@@ -118,7 +118,6 @@ void ex5(){
         printf("Os valores informados NAO formam um triangulo.\n");
     }
 
-    return 0;
 }
 void ex6(){
 
